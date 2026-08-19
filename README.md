@@ -1,2 +1,2 @@
 # FirstCalculator
-A basic calculator in Python
+This is a basic calculator in Python
